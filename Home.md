@@ -2,10 +2,10 @@
 
 Green Arrow, a Robinhood clone.
 
-## [Feature List](https://github.com/wylin94/AAw19d1-AirBnb-Clone/wiki/MVP-List)
+## [Feature List](https://github.com/wylin94/Green-Arrow/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria](https://github.com/wylin94/AAw19d1-AirBnb-Clone/wiki/User-Stories)
+## [User Stories and Acceptance Criteria](https://github.com/wylin94/Green-Arrow/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema](https://github.com/wylin94/AAw19d1-Tinybnb-Clone/wiki/Database-Schema)
