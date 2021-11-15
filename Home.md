@@ -1,9 +1,6 @@
-Welcome to the Green-Arrow wiki!
+# Welcome to the Green Arrow wiki!
 
-
-# Welcome to the Airbnb wiki!
-
-Tinybnb, a Airbnb clone.
+Green Arrow, a Robinhood clone.
 
 ## [Feature List](https://github.com/wylin94/AAw19d1-AirBnb-Clone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
