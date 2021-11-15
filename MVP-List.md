@@ -2,30 +2,23 @@
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site. (guest demo login)
-* Users can't use certain features without logging in.
+* Users can use a demo log in to try the site.
+* Unregister users cannot see see any features of the website except the splash page.
 
-## 2. Spots(listing)
-* Logged in users can create new spots.
-* Logged in users can edit and delete their own spots.
-* All users can view spots on the homepage.
+## 2. Dashboard/Portfolio
+* Logged in user can view a chart of their combined portfolio.
+* Logged in user can view their stock list on the right.
 
-## 3. Bookings
-* Logged in users can view their bookings.
-* Logged in users can book a spot within the available date(not black out date).
-* Logged in users can edit and delete their own bookings.
+## 3. Stock Detail
+* Logged in user can view individual stock detail including price chart, stock info, relevant news
+* Logged in user can buy and sell stock. 
+* Logged in user can add the selected stock to their watchlist. 
 
-## 4. Spots search (by location & availability) & Google Maps on search
-* User can search spots on every page.
-* User can search by location, name of tiny house, search by check in/check out date, number of guests.
+## 4. Watchlist
+* Logged in user can create a watchlist in the dashboard/portfolio page.
+* Logged in user can delete a watchlist in the dashboard/portfolio page.
+* Logged in user can add an asset to the selected watchlist.
+* Logged in user can delete an asset from the selected watchlist.
 
-## 5. Reviews(for verified users who have stayed) 
-* Demo user has the ability to write review on all spots(for demo purpose).
-* All users can view reviews.
-* Users can give reviews to spots they have stayed 
-* user can edit and delete their own reviews.
-
-
-## 6. Bonus
-* Messaging
-* User/host profiles
+## 5. Search
+* Logged in user can search for an asset in the dashboard/portfolio page.
