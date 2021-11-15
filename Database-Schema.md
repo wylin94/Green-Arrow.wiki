@@ -17,7 +17,6 @@
 | createdAt   | timestamp | not null             |
 | updatedAt   | timestamp | not null             |
 
-
 ## `Transactions`
 | column name   | data type     | details              |
 | ------------- | ------------- | -------------------- |
@@ -28,6 +27,12 @@
 | purchasePrice | int           | pk, not null         |
 | createdAt     | timestamp     | not null             |
 | updatedAt     | timestamp     | not null             |
+* userId is foreign key, references user table(id), relation is one to many 
+  * One transaction belongs to one user
+  * One user has many transaction
+* assetId is foreign key, references user asset(id), relation is one to many 
+  * One transaction belongs to one asset
+  * One asset has many transaction
 
 ## `WatchList`
 | column name   | data type     | details              |
@@ -37,4 +42,10 @@
 | assetId       | int           | pk, not null, unique |
 | createdAt     | timestamp     | not null             |
 | updatedAt     | timestamp     | not null             |
+* userId is foreign key, references user table(id), relation is one to many 
+  * One watchlist item belongs to one user
+  * One user has many watchlist item
+* assetId is foreign key, references user asset(id), relation is one to many 
+  * One watchlist item belongs to one asset
+  * One asset has many watchlist item
 
