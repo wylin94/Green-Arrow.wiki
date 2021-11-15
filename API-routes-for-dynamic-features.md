@@ -1,4 +1,4 @@
-# API routes for dynamic features:
+# API routes for dynamic features
 
 ## Spots
 * add spot: `POST /spots`
