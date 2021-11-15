@@ -8,7 +8,7 @@
 | createdAt      | timestamp     | not null             |
 | updatedAt      | timestamp     | not null             |
 
-## 'Asset'
+## `Asset`
 | column name | data type | details              |
 | ----------- | --------- | -------------------- |
 | id          | int       | pk, not null, unique |
