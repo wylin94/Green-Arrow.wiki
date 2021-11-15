@@ -1,5 +1,18 @@
 # API routes for dynamic features
 
+## Stock
+* buy stock: `POST /stock`
+* sell stock: `DELETE /stock`
+
+## Watchlist
+* Create a watchlist: `POST /watchlists`
+* Edit a watchlist: `POST /watchlists`
+* Delete a watchlist: `DELETE /watchlists`
+
+## Asset to Watch
+
+
+
 ## Spots
 * add spot: `POST /spots`
 * update a spot: `PUT /spots/:spotId`
