@@ -35,11 +35,6 @@
   * One transaction belongs to one asset
   * One asset has many transaction
 
-## `Transactions`
-| column name   | data type     | details              |
-| ------------- | ------------- | -------------------- |
-| id            | int           | pk, not null, unique |
-
 ## `WatchList`
 | column name   | data type     | details              |
 | ------------- | ------------- | -------------------- |
