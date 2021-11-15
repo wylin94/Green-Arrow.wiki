@@ -5,6 +5,7 @@
 | userName       | varchar(50)   | not null, unique     |
 | email          | varchar(255)  | not null, unique     |
 | hashedPassword | varchar(255)  | not null             |
+| buyingPower    | int           | not null             |
 | createdAt      | timestamp     | not null             |
 | updatedAt      | timestamp     | not null             |
 
