@@ -47,7 +47,7 @@
 * userId is foreign key, references user table(id), relation is one to many 
   * One watchlist item belongs to one user
   * One user has many watchlist item
-* assetId is foreign key, references user asset(id), relation is one to many 
+* stockId is foreign key, references user stock(id), relation is one to many 
   * One watchlist has many stock
   * One stock has many watchlist
 
