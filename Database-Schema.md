@@ -9,7 +9,7 @@
 | last_name       | varchar(50)   | not null             |
 | email           | varchar(255)  | not null, unique     |
 | hashed_password | varchar(255)  | not null             |
-| buying_power    | int           | not null             |
+| buying_power    | float         | not null             |
 | created_at      | timestamp     | not null             |
 | updated_at      | timestamp     | not null             |
 
@@ -20,7 +20,7 @@
 | user_id        | int           | not null             |
 | ticker         | varchar(50)   | not null             |
 | share          | int           | not null             | 
-| purchase_price | int           | not null             |
+| purchase_price | float         | not null             |
 | created_at     | timestamp     | not null             |
 | updated_at     | timestamp     | not null             |
 * user_id foreign key, references user table(id), relation is one to many 
@@ -35,7 +35,7 @@
 | ticker         | varchar(50)   | not null             |
 | type           | varchar(50)   | not null             |
 | share          | int           | not null             | 
-| price          | int           | not null             |
+| price          | float         | not null             |
 | created_at     | timestamp     | not null             |
 | updated_at     | timestamp     | not null             |
 * user_id foreign key, references user table(id), relation is one to many 
