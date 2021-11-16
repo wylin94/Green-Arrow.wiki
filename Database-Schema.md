@@ -9,7 +9,7 @@
 | created_at      | timestamp     | not null             |
 | updated_at      | timestamp     | not null             |
 
-## `Transactions`
+## `Portfolio`
 | column name    | data type     | details              |
 | -------------- | ------------- | -------------------- |
 | id             | int           | pk, not null, unique |
@@ -17,6 +17,18 @@
 | ticker         | varchar(50)   | not null             |
 | share          | int           | not null             | 
 | purchase_price | int           | not null             |
+| created_at     | timestamp     | not null             |
+| updated_at     | timestamp     | not null             |
+
+## `Transactions`
+| column name    | data type     | details              |
+| -------------- | ------------- | -------------------- |
+| id             | int           | pk, not null, unique |
+| user_id        | int           | not null             |
+| ticker         | varchar(50)   | not null             |
+| type           | varchar(50)   | not null             |
+| share          | int           | not null             | 
+| price          | int           | not null             |
 | created_at     | timestamp     | not null             |
 | updated_at     | timestamp     | not null             |
 * user_id foreign key, references user table(id), relation is one to many 
