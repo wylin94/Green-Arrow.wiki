@@ -18,7 +18,7 @@
 | -------------- | ------------- | -------------------- |
 | id             | int           | pk, not null, unique |
 | user_id        | int           | not null             |
-| ticker         | varchar(50)   | not null             |
+| ticker         | varchar(5)   | not null             |
 | share          | int           | not null             | 
 | purchase_price | float         | not null             |
 | created_at     | timestamp     | not null             |
@@ -32,8 +32,8 @@
 | -------------- | ------------- | -------------------- |
 | id             | int           | pk, not null, unique |
 | user_id        | int           | not null             |
-| ticker         | varchar(50)   | not null             |
-| type           | varchar(50)   | not null             |
+| ticker         | varchar(5)   | not null             |
+| type           | varchar(10)   | not null             |
 | share          | int           | not null             | 
 | price          | float         | not null             |
 | created_at     | timestamp     | not null             |
@@ -48,7 +48,7 @@
 | id          | int           | not null, unique     |
 | user_id     | int           | not null             |
 | name        | varchar(50)   | not null             |
-| ticker      | varchar(50)   | not null             |
+| ticker      | varchar(5)   | not null             |
 | created_at  | timestamp     | not null             |
 | updated_at  | timestamp     | not null             |
 * user_id is foreign key, references user table(id), relation is one to many 
