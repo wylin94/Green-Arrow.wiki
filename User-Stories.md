@@ -31,44 +31,31 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Spots
-### View Spots
-* As a guest, I want to be able to view all spots on '/' page by location/cities.
+## Dashboard/Portfolio
 
-* As a logged in user, I want to be able to view all my spots.
-  * When I'm on the '/' page: 
-    * I can view all of the spots I have hosted through the 'host/my posts' dropdown from profile.
+### Portfolio Chart
+* As a logged in user, I want to be able to view my combined portfolio chart on the dashboard/portfolio page.
+  * So that I can easily see my current total balance (cash + stock).
 
+### Stock List
+* As a logged in user, I want to be able to view all my purchased stocks.
+  * So I can easily so I can easily navigate to stock detail page.
 
-
-## Bookings
-### View Bookings
-* As a logged in user, I want to be able to view all my bookings through the 'host/reservations' dropdown from profile.
-
-### Create/update/delete Spots
-* As a logged in user, I want to be able to create new bookings.
-  * While on reservations/bookings page
-    * I can create/update/delete bookings
-
-## Reviews
-### View Reviews
-* All guests can see reviews on each spot page
-
-### Create Reviews
-* As a logged in user, I want to be able to create new reviews on each spot page.
-  * While on each spot page
-    * I can create/update/delete reviews
+### Watchlist
+* As a logged in user, I want to be able to view my watchlist.
+  * So I can easily keep tracks of the stock I am interested in.
 
 
-## Search
+## Stock Detail
 
-### Search Spots
-* As an unregistered and unauthorized user, I want to be able to search spots.
-  * While on any page of the site:
-    * I can find a search box on the navigation bar to search the spots based on location, dates, and number of guests. And the search bar will be able to provide me a list of suggested spots.
-      * So I can easily find the relevant spots.
+### Stock Chart
+* As a logged in user, I want to be able to view the price chart of the selected stock.
+  * So I can easily make informed investment decision.
 
-## Bonus: Profile
+### Buy/Sell
+* As a logged in user, I want the buy/sell feature readily available in the stock detail page.
+  * So I can perform my investing actions fast and with ease.
 
-## Bonus: Messaging
-
+### Add to watchlist
+* As a logged in user, I want to be able to add the selected stock to my watchlist.
+  * So I can easily comes back to the stock detail page.
