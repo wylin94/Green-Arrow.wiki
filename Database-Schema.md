@@ -13,7 +13,7 @@
 | created_at      | timestamp     | not null             |
 | updated_at      | timestamp     | not null             |
 
-## `Portfolio`
+## `Portfolios`
 | column name    | data type     | details              |
 | -------------- | ------------- | -------------------- |
 | id             | int           | pk, not null, unique |
@@ -42,7 +42,7 @@
   * One transaction belongs to one user
   * One user has many transaction
 
-## `WatchList`
+## `WatchLists`
 | column name | data type     | details              |
 | ----------- | ------------- | -------------------- |
 | id          | int           | not null, unique     |
