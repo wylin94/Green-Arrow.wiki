@@ -13,8 +13,8 @@
 | column name | data type | details              |
 | ----------- | --------- | -------------------- |
 | id          | int       | pk, not null, unique |
-| ticker      | int       | pk, not null, unique |
-| company     | int       | pk, not null         |
+| ticker      | int       | not null, unique     |
+| company     | int       | not null             |
 | createdAt   | timestamp | not null             |
 | updatedAt   | timestamp | not null             |
 
@@ -22,10 +22,10 @@
 | column name   | data type     | details              |
 | ------------- | ------------- | -------------------- |
 | id            | int           | pk, not null, unique |
-| userId        | int           | pk, not null, unique |
-| stockId       | int           | pk, not null         |
-| share         | int           | pk, not null         |  
-| purchasePrice | int           | pk, not null         |
+| userId        | int           | not null             |
+| stockId       | int           | not null             |
+| share         | int           | not null             | 
+| purchasePrice | int           | not null             |
 | createdAt     | timestamp     | not null             |
 | updatedAt     | timestamp     | not null             |
 * userId is foreign key, references user table(id), relation is one to many 
@@ -38,9 +38,10 @@
 ## `WatchList`
 | column name   | data type     | details              |
 | ------------- | ------------- | -------------------- |
-| id            | int           | pk, not null, unique |
-| userId        | int           | pk, not null, unique |
-| stockId       | int           | pk, not null, unique |
+| id            | int           | not null, unique     |
+| userId        | int           | not null             |
+| name          | varchar(50)   | not null             |
+| stockId       | int           | not null             |  
 | createdAt     | timestamp     | not null             |
 | updatedAt     | timestamp     | not null             |
 * userId is foreign key, references user table(id), relation is one to many 
