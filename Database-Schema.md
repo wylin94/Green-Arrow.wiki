@@ -1,9 +1,10 @@
 [Database Schema Image](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
+[test](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
 
 ## `Users`
 | column name     | data type     | details              |
 | --------------- | ------------- | -------------        |
-| id              | int           | pk, not null, unique |
+| id              | int           | pk, not null, unique |`
 | user_name       | varchar(50)   | not null, unique     |
 | email           | varchar(255)  | not null, unique     |
 | hashed_password | varchar(255)  | not null             |
