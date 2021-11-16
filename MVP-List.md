@@ -16,7 +16,10 @@
 
 ## 4. Watchlist
 * Logged in user can create a watchlist in the dashboard/portfolio page.
+* Logged in user can edit a watchlist in the dashboard/portfolio page.
 * Logged in user can delete a watchlist in the dashboard/portfolio page.
+
+## 5. Asset to watch
 * Logged in user can add an asset to the selected watchlist.
 * Logged in user can delete an asset from the selected watchlist.
 
