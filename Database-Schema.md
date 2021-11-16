@@ -19,6 +19,9 @@
 | purchase_price | int           | not null             |
 | created_at     | timestamp     | not null             |
 | updated_at     | timestamp     | not null             |
+* user_id foreign key, references user table(id), relation is one to many 
+  * One portfolio belongs to one user
+  * One user has many portfolio
 
 ## `Transactions`
 | column name    | data type     | details              |
