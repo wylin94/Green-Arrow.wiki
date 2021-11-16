@@ -1,5 +1,3 @@
-# API routes for dynamic features
-
 ## Stock
 * buy stock: `POST /stock`
 * sell stock: `DELETE /stock`
