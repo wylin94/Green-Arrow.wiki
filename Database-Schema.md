@@ -1,5 +1,5 @@
 
-[dbdiagram.io](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
+[Database Schema Image](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
 
 ## `Users`
 | column name     | data type     | details              |
