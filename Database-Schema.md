@@ -9,7 +9,7 @@
 | createdAt      | timestamp     | not null             |
 | updatedAt      | timestamp     | not null             |
 
-## `Asset`
+## `Stock`
 | column name | data type | details              |
 | ----------- | --------- | -------------------- |
 | id          | int       | pk, not null, unique |
@@ -23,7 +23,7 @@
 | ------------- | ------------- | -------------------- |
 | id            | int           | pk, not null, unique |
 | userId        | int           | pk, not null, unique |
-| assetId       | int           | pk, not null         |
+| stockId       | int           | pk, not null         |
 | share         | int           | pk, not null         |  
 | purchasePrice | int           | pk, not null         |
 | createdAt     | timestamp     | not null             |
@@ -31,22 +31,22 @@
 * userId is foreign key, references user table(id), relation is one to many 
   * One transaction belongs to one user
   * One user has many transaction
-* assetId is foreign key, references user asset(id), relation is one to many 
-  * One transaction belongs to one asset
-  * One asset has many transaction
+* stockId is foreign key, references user asset(id), relation is one to many 
+  * One transaction belongs to one stock
+  * One stock has many transaction
 
 ## `WatchList`
 | column name   | data type     | details              |
 | ------------- | ------------- | -------------------- |
 | id            | int           | pk, not null, unique |
 | userId        | int           | pk, not null, unique |
-| assetId       | int           | pk, not null, unique |
+| stockId       | int           | pk, not null, unique |
 | createdAt     | timestamp     | not null             |
 | updatedAt     | timestamp     | not null             |
 * userId is foreign key, references user table(id), relation is one to many 
   * One watchlist item belongs to one user
   * One user has many watchlist item
 * assetId is foreign key, references user asset(id), relation is one to many 
-  * One watchlist item belongs to one asset
-  * One asset has many watchlist item
+  * One watchlist item belongs to one stock
+  * One stock has many watchlist item
 
