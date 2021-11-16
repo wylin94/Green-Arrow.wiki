@@ -44,7 +44,7 @@
 | id          | int           | not null, unique     |
 | user_id     | int           | not null             |
 | name        | varchar(50)   | not null             |
-| ticker      | int           | not null             |  
+| ticker      | varchar(50)   | not null             |
 | created_at  | timestamp     | not null             |
 | updated_at  | timestamp     | not null             |
 * user_id is foreign key, references user table(id), relation is one to many 
