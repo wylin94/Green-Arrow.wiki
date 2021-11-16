@@ -1,6 +1,9 @@
 
 [Database Schema Image](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
 
+<iframe width="560" height="315" src='https://dbdiagram.io/embed/619338c602cf5d186b57d01e'> </iframe>
+
+
 ## `Users`
 | column name     | data type     | details              |
 | --------------- | ------------- | -------------        |
