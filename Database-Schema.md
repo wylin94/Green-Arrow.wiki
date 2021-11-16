@@ -10,13 +10,13 @@
 | updated_at      | timestamp     | not null             |
 
 ## `Stock`
-| column name | data type | details              |
-| ----------- | --------- | -------------------- |
-| id          | int       | pk, not null, unique |
-| ticker      | int       | not null, unique     |
-| company     | int       | not null             |
-| created_at  | timestamp | not null             |
-| updated_at  | timestamp | not null             |
+| column name | data type   | details              |
+| ----------- | ----------- | -------------------- |
+| id          | int         | pk, not null, unique |
+| ticker      | varchar(50) | not null, unique     |
+| company     | int         | not null             |
+| created_at  | timestamp   | not null             |
+| updated_at  | timestamp   | not null             |
 
 ## `Transactions`
 | column name    | data type     | details              |
