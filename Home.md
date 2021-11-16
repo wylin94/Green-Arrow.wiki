@@ -17,5 +17,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Frontend Routes](https://github.com/wylin94/Green-Arrow/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
-## [Frontend Routes](https://github.com/wylin94/Green-Arrow/wiki/Wire-Frame)
+## [Wire Frame](https://github.com/wylin94/Green-Arrow/wiki/Wire-Frame)
+Rough layout of the site
 
