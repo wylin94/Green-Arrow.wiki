@@ -59,3 +59,9 @@
 ### Add to watchlist
 * As a logged in user, I want to be able to add the selected stock to my watchlist.
   * So I can easily comes back to the stock detail page.
+
+## Search Bar
+
+### Search Stock
+* As a logged in user, I want to be able to perform search on the navigation bar.
+  * so I can easily pull up the stock detail page I am looking for.
