@@ -1,5 +1,5 @@
 [Database Schema Image](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
-![](https://github.com/rsdimatulac/Flybook/wiki/images/Flybook.png)
+
 ## `Users`
 | column name     | data type     | details              |
 | --------------- | ------------- | -------------        |
