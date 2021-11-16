@@ -1,5 +1,5 @@
 
-![](https://dbdiagram.io/embed/619338c602cf5d186b57d01e)
+`https://dbdiagram.io/embed/619338c602cf5d186b57d01e`
 
 ## `Users`
 | column name     | data type     | details              |
