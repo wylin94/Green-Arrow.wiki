@@ -1,3 +1,5 @@
+# Welcome to the Green Arrow wiki!
+
 Green Arrow is a Robinhood clone.
 
 ## [Feature List](https://github.com/wylin94/Green-Arrow/wiki/MVP-List)
