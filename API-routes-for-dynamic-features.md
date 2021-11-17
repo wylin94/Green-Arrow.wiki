@@ -1,7 +1,7 @@
 ## Stock
-* View stock: `GET /portfolio`
-* Buy stock: `POST /portfolio`
-* Sell stock: `DELETE /portfolio/:ticker`
+* View stock: `GET /portfolios`
+* Buy stock: `POST /portfolios`
+* Sell stock: `DELETE /portfolios/:ticker`
 
 ## Watchlist
 * View watchlist: `GET /watchlists`
