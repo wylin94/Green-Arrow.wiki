@@ -1,4 +1,4 @@
-# Welcome to the Green Arrow wiki!
+# Welcome to the GreenArrow wiki!
 
 GreenArrow, a Robinhood clone, is a popular stock trading platform whose mission is to "democratize finance for all" by offering commission free trading on individual companies.
 
