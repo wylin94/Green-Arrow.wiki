@@ -1,4 +1,4 @@
-![](https://github.com/wylin94/Green-Arrow/blob/main/app/models/Green%20Arrow%20Database%20Schema.png?raw=true)
+![](https://github.com/wylin94/Green-Arrow/blob/main/react-app/public/images/Green%20Arrow%20Database%20Schema.png)
 
 
 ## `Users`
